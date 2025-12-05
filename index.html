@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RiskXLabs WORD Command Center</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            background: '#020617',
+            panel: '#02081f',
+            accent: '#14F1FF',
+            accentSoft: '#22c55e',
+            danger: '#f97316',
+            dangerDeep: '#f97316',
+            textSoft: '#94a3b8'
+          },
+          boxShadow: {
+            'neon': '0 0 25px rgba(20, 241, 255, 0.4)',
+          },
+          fontFamily: {
+            sans: ['system-ui', 'ui-sans-serif', 'SF Pro Text', 'Roboto', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="./css/overrides.css" />
+</head>
+<body class="bg-background text-slate-100 min-h-screen">
+  <div id="root" class="max-w-7xl mx-auto px-4 py-6"></div>
+
+  <!-- React & Babel UMD builds -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <!-- Chart.js for simple charts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <script src="./js/wordData.js"></script>
+  <script type="text/babel" src="./js/app.js"></script>
+</body>
+</html>
